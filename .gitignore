@@ -1,0 +1,16 @@
+# Environment variables (contains API keys - never push this)
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Generated output
+comparison_report.md
+
+# OS / Editor junk
+.DS_Store
+.vscode/
